@@ -1,0 +1,10 @@
+{
+	"name": "LS_KeyVault_Retail",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://kv-retail-ck26.vault.azure.net/"
+		}
+	}
+}
