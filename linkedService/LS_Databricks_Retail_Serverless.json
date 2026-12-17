@@ -1,0 +1,12 @@
+{
+	"name": "LS_Databricks_Retail_Serverless",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405618044765569.9.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/a5295e3c-bac1-4032-8e5a-8a55bed62ad8/resourceGroups/retail-rg-ck26/providers/Microsoft.Databricks/workspaces/retaildatabricks-ck26"
+		}
+	}
+}
