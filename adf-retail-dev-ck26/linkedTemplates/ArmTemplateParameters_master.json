@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-retail-dev-ck26"
+		},
+		"LS_ADLS_Retail_properties_typeProperties_url": {
+			"value": "https://retailadls26.dfs.core.windows.net/"
+		},
+		"LS_KeyVault_Retail_properties_typeProperties_baseUrl": {
+			"value": "https://kv-retail-ck26.vault.azure.net/"
+		},
+		"LS_SQL_Retail_properties_typeProperties_server": {
+			"value": "sql-retail-ck26.database.windows.net"
+		},
+		"LS_SQL_Retail_properties_typeProperties_database": {
+			"value": "@{linkedService().DatabaseName}"
+		},
+		"LS_SQL_Retail_properties_typeProperties_userName": {
+			"value": "retailadmin"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
