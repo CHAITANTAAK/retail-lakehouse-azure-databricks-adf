@@ -1,0 +1,29 @@
+{
+	"name": "LS_SQL_Retail",
+	"properties": {
+		"parameters": {
+			"DatabaseName": {
+				"type": "string",
+				"defaultValue": "retail-store-a"
+			}
+		},
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "sql-retail-ck26.database.windows.net",
+			"database": "@{linkedService().DatabaseName}",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "retailadmin",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_KeyVault_Retail",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "sql-retail-password"
+			}
+		}
+	}
+}
