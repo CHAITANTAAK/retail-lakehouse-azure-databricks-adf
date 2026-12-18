@@ -1,1 +1,1 @@
-# retail-lakehouse-azure-databricks-adf
+docs: add retail lakehouse README
