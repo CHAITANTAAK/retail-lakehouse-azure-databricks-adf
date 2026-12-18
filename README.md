@@ -1,1 +1,1 @@
-docs: add retail lakehouse README
+# Retail / E-commerce Sales Lakehouse
