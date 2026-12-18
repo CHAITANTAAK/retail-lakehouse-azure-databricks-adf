@@ -1,6 +1,6 @@
 # Retail / E-commerce Sales Lakehouse
 
-End-to-end Azure Data Engineering project using Azure Data Factory, Azure SQL Database, ADLS Gen2, Azure Databricks, Unity Catalog, Azure Key Vault and 【entity-github¦canonical_name=github】 PR workflow.
+End-to-end Azure Data Engineering project using Azure Data Factory, Azure SQL Database, ADLS Gen2, Azure Databricks, Unity Catalog, Azure Key Vault and Key Vault and git PR workflow..
 
 ## Architecture
 Azure SQL retail-store-a (Mumbai) and retail-store-b (Pune) -> ADF Bronze ingestion -> ADLS Gen2 Parquet partitioned by source and ingestion_date -> Databricks PySpark Silver delta tables -> Databricks Gold star schema -> Power BI-ready Gold layer
