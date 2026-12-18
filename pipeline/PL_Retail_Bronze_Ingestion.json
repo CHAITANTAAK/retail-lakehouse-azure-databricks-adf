@@ -1,0 +1,32 @@
+{
+	"name": "PL_Retail_Bronze_Ingestion",
+	"properties": {
+		"activities": [
+			{
+				"name": "ForEach_Source",
+				"type": "ForEach",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@createArray('retail-store-a','retail-store-b')",
+						"type": "Expression"
+					},
+					"isSequential": true
+				}
+			}
+		],
+		"parameters": {
+			"IngestionDate": {
+				"type": "string",
+				"defaultValue": "2026-12-18"
+			}
+		},
+		"variables": {
+			"varSourceSystem": {
+				"type": "String"
+			}
+		},
+		"annotations": []
+	}
+}
