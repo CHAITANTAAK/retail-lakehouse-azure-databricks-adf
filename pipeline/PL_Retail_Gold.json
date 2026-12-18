@@ -14,6 +14,9 @@
 					"secureInput": false
 				},
 				"userProperties": [],
+				"typeProperties": {
+					"jobId": 722557378947527
+				},
 				"linkedServiceName": {
 					"referenceName": "LS_Databricks_Retail_Serverless",
 					"type": "LinkedServiceReference"
