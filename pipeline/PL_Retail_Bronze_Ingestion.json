@@ -1,0 +1,56 @@
+{
+	"name": "PL_Retail_Bronze_Ingestion",
+	"properties": {
+		"activities": [
+			{
+				"name": "ForEach_Source",
+				"type": "ForEach",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@createArray('retail-store-a','retail-store-b')",
+						"type": "Expression"
+					},
+					"isSequential": false,
+					"batchCount": 2,
+					"activities": [
+						{
+							"name": "Execute_Source_Ingestion",
+							"type": "ExecutePipeline",
+							"dependsOn": [],
+							"policy": {
+								"secureInput": false
+							},
+							"userProperties": [],
+							"typeProperties": {
+								"pipeline": {
+									"referenceName": "PL_Retail_Bronze_Source_Ingestion",
+									"type": "PipelineReference"
+								},
+								"waitOnCompletion": true,
+								"parameters": {
+									"SourceSystem": {
+										"value": "@item()",
+										"type": "Expression"
+									},
+									"IngestionDate": {
+										"value": "@pipeline().parameters.IngestionDate",
+										"type": "Expression"
+									}
+								}
+							}
+						}
+					]
+				}
+			}
+		],
+		"parameters": {
+			"IngestionDate": {
+				"type": "string",
+				"defaultValue": "2026-12-18"
+			}
+		},
+		"annotations": []
+	}
+}
