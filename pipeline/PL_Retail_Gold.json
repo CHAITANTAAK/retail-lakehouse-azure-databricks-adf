@@ -1,0 +1,25 @@
+{
+	"name": "PL_Retail_Gold",
+	"properties": {
+		"activities": [
+			{
+				"name": "Job_Gold_Retail",
+				"type": "DatabricksJob",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"linkedServiceName": {
+					"referenceName": "LS_Databricks_Retail_Serverless",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": []
+	}
+}
