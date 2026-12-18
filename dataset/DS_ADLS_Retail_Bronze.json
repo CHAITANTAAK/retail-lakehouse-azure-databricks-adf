@@ -1,0 +1,38 @@
+{
+	"name": "DS_ADLS_Retail_Bronze",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADLS_Retail",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"SourceSystem": {
+				"type": "string",
+				"defaultValue": "retail-store-a"
+			},
+			"TableName": {
+				"type": "string",
+				"defaultValue": "customers"
+			},
+			"IngestionDate": {
+				"type": "string",
+				"defaultValue": "2026-12-18"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "data.parquet",
+				"folderPath": {
+					"value": "@concat('bronze/',dataset().TableName,'/source=',dataset().SourceSystem,'/ingestion_date=',dataset().IngestionDate)",
+					"type": "Expression"
+				},
+				"fileSystem": "retailproject"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
